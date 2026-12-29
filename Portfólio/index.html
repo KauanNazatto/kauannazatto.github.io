@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f1eb">
+<meta name="color-scheme" content="light">
+<title>Kauan Lucas Nazatto | Logística, PCP e Supply Chain</title>
+<meta name="description" content="Portfólio de Kauan Lucas Nazatto, estudante de Técnico em Logística com interesse em planejamento, controle de produção e Supply Chain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Kauan Lucas Nazatto, início">KLN</a>
+  <nav aria-label="Navegação principal">
+    <a href="#sobre">Sobre</a>
+    <a href="#habilidades">Competências</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="inicio" aria-labelledby="nome-kauan">
+    <p class="hero-nome-fundo" aria-hidden="true">KAUAN<br>LUCAS</p>
+    <figure class="hero-foto">
+      <img src="ImgKauanWebp.webp" alt="Kauan Lucas Nazatto" fetchpriority="high">
+    </figure>
+    <div class="hero-conteudo">
+      <p class="hero-contexto">Portfólio profissional · Logística</p>
+      <h1 id="nome-kauan">Kauan Lucas Nazatto</h1>
+      <p class="hero-cargo">Estudante de Técnico em Logística, com interesse em PCP e Supply Chain.</p>
+      <p class="hero-resumo">Interesse em transformar demanda em planejamento, organizar fluxos e compreender como cada etapa influencia o resultado da operação.</p>
+      <a class="link-principal" href="#projetos">Conheça meus projetos</a>
+    </div>
+    <p class="hero-rodape">Santa Bárbara d’Oeste, SP <span>Disponível para oportunidades na região</span></p>
+  </section>
+
+  <section class="secao sobre" id="sobre" aria-labelledby="titulo-sobre">
+    <header class="secao-cabecalho">
+      <p class="secao-indice">PERFIL</p>
+      <h2 id="titulo-sobre">Sobre mim e formação</h2>
+    </header>
+    <article class="sobre-texto">
+      <p class="sobre-destaque">Quero entender o caminho entre a demanda e a entrega: o que comprar, quanto, quando e como controlar.</p>
+      <p>Tenho interesse por processos, organização e análise de informações. Gosto de compreender como as atividades se conectam, identificar oportunidades de melhoria e utilizar ferramentas digitais para apoiar decisões.</p>
+      <p class="formacao"><strong>Ensino Médio Integrado ao Técnico em Logística</strong><br><a href="https://google.com/search?q=Etec+Prof+Dr+José+Dagnoni" target="_blank" rel="noopener noreferrer">ETEC Prof. Dr. José Dagnoni</a> · Centro Paula Souza<br>2026–2028 · Cursando</p>
+    </article>
+  </section>
+
+  <section class="secao competencias" id="habilidades" aria-labelledby="titulo-habilidades">
+    <header class="secao-cabecalho">
+      <p class="secao-indice">CONHECIMENTOS</p>
+      <h2 id="titulo-habilidades">Competências e ferramentas</h2>
+    </header>
+    <dl>
+      <div class="competencia-linha"><dt>Planejamento e PCP</dt><dd>Levantamento de demanda, planejamento de compras, cronogramas e dimensionamento de recursos.</dd></div>
+      <div class="competencia-linha"><dt>Supply Chain</dt><dd>Mapeamento de fluxos, relação com fornecedores, ESG e cadeia de suprimentos verde.</dd></div>
+      <div class="competencia-linha"><dt>Estoque e armazenagem</dt><dd>Curva ABC, FIFO/FEFO, inventário, recebimento, expedição e 5S.</dd></div>
+      <div class="competencia-linha"><dt>Transporte</dt><dd>Roteirização, modais e composição de custos de frete.</dd></div>
+      <div class="competencia-linha"><dt>Sistemas e dados</dt><dd>Excel e Google Sheets, fórmulas, tabelas dinâmicas, Google Forms e fundamentos de ERP/WMS.</dd></div>
+      <div class="competencia-linha"><dt>Indicadores</dt><dd>Indicadores de desempenho, OTIF e giro de estoque.</dd></div>
+   </dl> 
+  </section>
+
+  <section class="secao projetos" id="projetos" aria-labelledby="titulo-projetos">
+    <header class="secao-cabecalho projetos-cabecalho">
+      <p class="secao-indice">APLICAÇÃO</p>
+      <h2 id="titulo-projetos">Projetos e estudos de caso</h2>
+      <p>Exercícios acadêmicos que conectam conceitos de logística a situações práticas de planejamento, fluxo e tomada de decisão.</p>
+    </header>
+    <div class="projetos-controles" aria-label="Selecionar projeto">
+      <button type="button" data-ir="0" aria-controls="projeto-0">01 Gratigrão</button>
+      <button type="button" data-ir="1" aria-controls="projeto-1">02 Churrasco</button>
+      <button type="button" data-ir="2" aria-controls="projeto-2">03 ESG</button>
+      <span class="controles-espaco"></span>
+      <button type="button" id="ant" class="controle-nav" aria-label="Projeto anterior">Anterior</button>
+      <button type="button" id="prox" class="controle-nav" aria-label="Próximo projeto">Próximo</button>
+    </div>
+    <div class="pista" aria-label="Projetos apresentados" tabindex="0">
+      <article class="slide" id="projeto-0" aria-labelledby="projeto-titulo-0">
+        <header class="slide-cabecalho">
+          <p class="slide-numero">ESTUDO DE CASO 01</p>
+          <h3 id="projeto-titulo-0">Fluxo logístico da Cafeteria Gratigrão</h3>
+          <p class="slide-tipo">Trabalho em trio</p>
+          <ol class="etapas" aria-label="Etapas do fluxo"><li>Pedido</li><li>Recebimento</li><li>Armazenagem</li><li>Estoque</li><li>Separação</li><li>Entrega</li></ol>
+          <div class="arquivos"><a href="projetos/gratigrao-analise.pdf" download>Baixar análise em PDF</a><a href="projetos/gratigrao-fluxo.pdf" download>Baixar fluxograma em PDF</a></div>
+        </header>
+        <dl class="slide-detalhes">
+          <div><dt>Desafio</dt><dd>Anotação manual de pedidos e saída de insumos, com risco de erros e filas.</dd></div>
+          <div><dt>Proposta</dt><dd>Sistema de pedidos e rotatividade FIFO com identificação por data.</dd></div>
+          <div><dt>Recursos</dt><dd>Mapeamento de fluxo, planilha de controle e infográfico.</dd></div>
+          <div><dt>Aprendizado</dt><dd>O registro correto do estoque orienta a reposição e ajuda a reduzir desperdícios.</dd></div>
+        </dl>
+      </article>
+      <article class="slide" id="projeto-1" aria-labelledby="projeto-titulo-1">
+        <header class="slide-cabecalho">
+          <p class="slide-numero">ESTUDO DE CASO 02</p>
+          <h3 id="projeto-titulo-1">Planejamento de um churrasco corporativo</h3>
+          <p class="slide-tipo">Trabalho em grupo</p>
+          <ol class="etapas" aria-label="Etapas do planejamento"><li>Demanda</li><li>Compras</li><li>Recebimento</li><li>Estoque</li><li>Distribuição</li><li>Avaliação</li></ol>
+          <div class="arquivos"><a href="projetos/churrasco-relatorio.pdf" download>Baixar relatório em PDF</a><a href="projetos/churrasco-apresentacao.pdf" download>Baixar apresentação em PDF</a></div>
+        </header>
+        <dl class="slide-detalhes">
+          <div><dt>Desafio</dt><dd>Organizar um evento para 80 pessoas sem faltas nem excessos.</dd></div>
+          <div><dt>Proposta</dt><dd>Pesquisa de preferências, cálculo de quantidades, fluxo em 14 etapas e gestão de riscos.</dd></div>
+          <div><dt>Recursos</dt><dd>Google Forms, cronograma, orçamento e dimensionamento de equipe.</dd></div>
+          <div><dt>Aprendizado</dt><dd>Transformar a demanda em um plano de compras, recursos e prazos.</dd></div>
+        </dl>
+      </article>
+      <article class="slide" id="projeto-2" aria-labelledby="projeto-titulo-2">
+        <header class="slide-cabecalho">
+          <p class="slide-numero">ESTUDO DE CASO 03</p>
+          <h3 id="projeto-titulo-2">ESG e cadeia de suprimentos verde</h3>
+          <p class="slide-tipo">Trabalho em trio</p>
+          <ol class="etapas etapas-curtas" aria-label="Frentes de trabalho"><li>Diagnóstico</li><li>Fornecedores</li><li>Equipe</li><li>Embalagens</li></ol>
+          <div class="arquivos"><a href="projetos/esg-cadeia-verde.pdf" download>Baixar estudo em PDF</a></div>
+        </header>
+        <dl class="slide-detalhes">
+          <div><dt>Desafio</dt><dd>Desperdício de alimentos e falta de critérios ambientais para fornecedores de um supermercado.</dd></div>
+          <div><dt>Proposta</dt><dd>Metas para fornecedores, orientação da equipe e uso de papelão reciclado ou com certificação FSC.</dd></div>
+          <div><dt>Recursos</dt><dd>Análise ESG e proposta de melhoria.</dd></div>
+          <div><dt>Aprendizado</dt><dd>Decisões de suprimento afetam custos, imagem e impactos ambientais.</dd></div>
+        </dl>
+      </article>
+    </div>
+    <p class="projetos-observacao">Os materiais disponibilizados correspondem a atividades acadêmicas e estudos desenvolvidos em grupo.</p>
+  </section>
+</main>
+<footer id="contato">
+  <div class="footer-principal">
+    <p class="secao-indice">CONTATO</p>
+    <h2>Vamos conversar?</h2>
+    <p>Disponibilidade para oportunidades em Santa Bárbara d’Oeste, Americana e região.</p>
+  </div>
+  <address class="footer-links"><a href="mailto:klnazatto@gmail.com">E-mail</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></address>
+  <p class="footer-final">&copy; Kauan Lucas Nazatto </p>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
