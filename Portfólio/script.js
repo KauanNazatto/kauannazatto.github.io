@@ -22,3 +22,30 @@ if (pista && abas.length) {
   window.addEventListener("resize", marcar);
   marcar();
 }
+
+const elementoPosY = document.querySelector("#pY");
+const fundo = document.querySelector("#habilidades");
+const corOriginal = fundo ? fundo.style.backgroundColor : "";
+const p1 = document.querySelectorAll("secao-indice");
+const itensDd = document.querySelectorAll('dd.competencia-linha');
+
+window.addEventListener("scroll", () => {
+  const posicaoY = Math.trunc(window.scrollY);
+
+  if (elementoPosY) {
+    elementoPosY.textContent = posicaoY;
+  }
+
+  if (fundo) {
+    if (posicaoY > 1000 && posicaoY < 2210) {
+      fundo.style.backgroundColor = "var(--vermelho)";
+      p1.forEach((p1) => { p1.style.color = "var(--papel)"; });
+      itensDd.forEach((dd) => { dd.style.color = "var(--papel)"; });
+    } else {
+      fundo.style.backgroundColor = corOriginal;
+      p1.forEach((p1) => { p1.style.color = "var(--vermelho)"; });
+      itensDd.forEach((dd) => { dd.style.color = "var(--vermelho)"; });
+    }
+  }
+});
+
