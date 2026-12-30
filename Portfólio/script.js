@@ -176,7 +176,7 @@ if (ctx && foto && !reduzir) {
     canvas.width = Math.max(1, Math.floor(foto.naturalWidth * escala));
     canvas.height = Math.max(1, Math.floor(foto.naturalHeight * escala));
 
-    const passo = Math.max(1, Math.round(canvas.width / 122));
+    const passo = Math.max(1, Math.round(canvas.width / 180));
 
     const desenharFoto = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
