@@ -1,0 +1,776 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4f1eb">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Termos de Uso do portfólio de Kauan Lucas Nazatto. Conheça as condições de acesso e utilização dos conteúdos publicados.">
+
+    <title>Termos de Uso — Kauan Lucas Nazatto</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --papel: #f4f1eb;
+            --tinta: #20201e;
+            --tinta-suave: #65615c;
+            --linha: #d4cec4;
+            --vermelho: #b92732;
+            --vermelho-escuro: #8f1d27;
+            --largura: 1160px;
+            --margem: clamp(24px, 7vw, 100px);
+            --ease: cubic-bezier(.22, 1, .36, 1);
+        }
+
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 35px;
+        }
+
+        body {
+            min-height: 100vh;
+            background: var(--papel);
+            color: var(--tinta);
+            font-family: "DM Sans", sans-serif;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .pagina {
+            width: min(calc(100% - var(--margem) * 2), var(--largura));
+            margin-inline: auto;
+        }
+
+        .topo {
+            min-height: 94px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid var(--linha);
+        }
+
+        .marca {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .marca-nome {
+            font-family: "Manrope", sans-serif;
+            font-size: 17px;
+            font-weight: 800;
+            letter-spacing: -.8px;
+        }
+
+        .marca-area {
+            color: var(--tinta-suave);
+            font-size: 10px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .topo-link {
+            color: var(--tinta-suave);
+            font-size: 11px;
+            transition: color .3s;
+        }
+
+        .topo-link:hover {
+            color: var(--vermelho);
+        }
+
+        .cabecalho {
+            padding-block: clamp(65px, 10vw, 115px) 55px;
+            border-bottom: 1px solid var(--linha);
+        }
+
+        .indice {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 27px;
+            color: var(--vermelho);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .indice::before {
+            content: "";
+            width: 32px;
+            height: 1px;
+            background: var(--vermelho);
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Manrope", sans-serif;
+        }
+
+        h1 {
+            max-width: 800px;
+            font-size: clamp(48px, 7vw, 82px);
+            font-weight: 800;
+            line-height: .98;
+            letter-spacing: -.065em;
+        }
+
+        h1 span {
+            color: var(--vermelho);
+        }
+
+        .introducao {
+            max-width: 590px;
+            margin-top: 25px;
+            color: var(--tinta-suave);
+            font-size: 14px;
+            line-height: 1.9;
+        }
+
+        .atualizacao {
+            display: inline-block;
+            margin-top: 27px;
+            color: var(--tinta-suave);
+            font-size: 10px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .documento {
+            display: grid;
+            grid-template-columns: minmax(180px, .65fr) minmax(0, 1.7fr);
+            gap: clamp(35px, 8vw, 115px);
+            padding-block: 65px 100px;
+        }
+
+        .indice-documento {
+            align-self: start;
+            position: sticky;
+            top: 30px;
+        }
+
+        .indice-documento h2 {
+            margin-bottom: 22px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .indice-documento nav {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .indice-documento a {
+            color: var(--tinta-suave);
+            font-size: 11px;
+            line-height: 1.5;
+            transition: color .25s;
+        }
+
+        .indice-documento a:hover,
+        .indice-documento a.ativo {
+            color: var(--vermelho);
+        }
+
+        .conteudo-documento {
+            min-width: 0;
+        }
+
+        .secao-documento {
+            padding-block: 0 39px;
+            margin-bottom: 39px;
+            border-bottom: 1px solid var(--linha);
+            scroll-margin-top: 30px;
+        }
+
+        .secao-documento:last-child {
+            margin-bottom: 0;
+        }
+
+        .secao-numero {
+            display: block;
+            margin-bottom: 15px;
+            color: var(--vermelho);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        .secao-documento h2 {
+            margin-bottom: 18px;
+            font-size: clamp(22px, 3vw, 29px);
+            font-weight: 700;
+            letter-spacing: -.8px;
+            line-height: 1.2;
+        }
+
+        .secao-documento h3 {
+            margin: 25px 0 10px;
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .secao-documento p {
+            margin-bottom: 14px;
+            color: var(--tinta-suave);
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .secao-documento p:last-child {
+            margin-bottom: 0;
+        }
+
+        .secao-documento ul {
+            display: grid;
+            gap: 10px;
+            padding-left: 18px;
+            color: var(--tinta-suave);
+        }
+
+        .secao-documento li {
+            padding-left: 5px;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .secao-documento li::marker {
+            color: var(--vermelho);
+        }
+
+        .secao-documento a {
+            color: var(--vermelho);
+            text-decoration: underline;
+            text-decoration-color: rgba(185, 39, 50, .35);
+            text-underline-offset: 3px;
+        }
+
+        .secao-documento a:hover {
+            color: var(--vermelho-escuro);
+        }
+
+        .observacao {
+            padding-left: 18px;
+            border-left: 2px solid var(--vermelho);
+        }
+
+        .rodape {
+            min-height: 78px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            border-top: 1px solid var(--linha);
+            color: var(--tinta-suave);
+            font-size: 10px;
+            letter-spacing: .6px;
+        }
+
+        .rodape strong {
+            color: var(--tinta);
+            font-weight: 700;
+        }
+
+        .rodape-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .rodape-links a {
+            transition: color .25s;
+        }
+
+        .rodape-links a:hover,
+        .rodape-links a[aria-current="page"] {
+            color: var(--vermelho);
+        }
+
+        .entrada {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: aparecer .8s var(--ease) forwards;
+        }
+
+        @keyframes aparecer {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 760px) {
+            .documento {
+                grid-template-columns: 1fr;
+                gap: 35px;
+                padding-block: 45px 75px;
+            }
+
+            .indice-documento {
+                position: static;
+                padding-bottom: 25px;
+                border-bottom: 1px solid var(--linha);
+            }
+
+            .indice-documento nav {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 13px 20px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            :root {
+                --margem: 23px;
+            }
+
+            .topo {
+                min-height: 78px;
+            }
+
+            .marca-nome {
+                font-size: 15px;
+            }
+
+            .topo-link {
+                font-size: 10px;
+            }
+
+            .cabecalho {
+                padding-block: 65px 40px;
+            }
+
+            h1 {
+                font-size: clamp(45px, 12vw, 62px);
+            }
+
+            .introducao {
+                font-size: 13px;
+            }
+
+            .documento {
+                padding-top: 38px;
+            }
+
+            .indice-documento nav {
+                grid-template-columns: 1fr;
+            }
+
+            .secao-documento {
+                padding-bottom: 30px;
+                margin-bottom: 30px;
+            }
+
+            .secao-documento p,
+            .secao-documento li {
+                font-size: 12px;
+            }
+
+            .rodape {
+                min-height: 85px;
+                align-items: flex-start;
+                justify-content: center;
+                flex-direction: column;
+                gap: 12px;
+                padding-block: 17px;
+                font-size: 9px;
+            }
+
+            .rodape-links {
+                gap: 18px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
+        }
+        
+  .footer-links {
+      display:grid;
+  place-items:center;     
+  }
+        
+        .footer-links a {
+  width: 30vw;
+  max-width: 270px; 
+  text-align:center;     
+  background-color:var(--vermelho); 
+  padding: .65rem 1.4rem;
+  border: 1px solid #4a4844;
+  color: var(--papel);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .25s, border-color .25s;
+}
+
+.footer-links a:hover {
+  background: var(--vermelho-escuro);
+  border-color: var(--vermelho-escuro);
+  color: #fff;
+}
+
+ @media (min-width:1024px) {
+     .footer-links {
+         place-items:start;
+         
+     }
+ }
+    </style>
+</head>
+
+<body>
+    <div class="pagina">
+        <header class="topo entrada">
+            <a class="marca" href="./" aria-label="Voltar ao portfólio">
+                <span class="marca-nome">KAUAN LUCAS</span>
+                <span class="marca-area">Logística</span>
+            </a>
+
+            <a class="topo-link" href="./">Voltar ao portfólio</a>
+        </header>
+
+        <main>
+            <header class="cabecalho entrada">
+                <p class="indice">Documento institucional | 02</p>
+
+                <h1>
+                    <span>Termos de uso.</span>
+                </h1>
+
+                <p class="introducao">
+                    Estes termos estabelecem as condições gerais de acesso
+                    e utilização do portfólio de Kauan Lucas Nazatto,
+                    incluindo seus conteúdos, projetos e materiais publicados.
+                </p>
+
+                <time class="atualizacao" datetime="2026-12-31">
+                    Última atualização: 31 de dezembro de 2026
+                </time>
+            </header>
+
+            <div class="documento">
+                <aside class="indice-documento">
+                    <h2>Neste documento</h2>
+
+                    <nav aria-label="Índice dos termos de uso">
+                        <a href="#aceitacao">01. Aceitação</a>
+                        <a href="#objetivo">02. Objetivo</a>
+                        <a href="#propriedade">03. Propriedade intelectual</a>
+                        <a href="#utilizacao">04. Utilização</a>
+                        <a href="#projetos">05. Projetos e downloads</a>
+                        <a href="#links">06. Links externos</a>
+                        <a href="#disponibilidade">07. Disponibilidade</a>
+                        <a href="#responsabilidade">08. Responsabilidade</a>
+                        <a href="#alteracoes">09. Alterações</a>
+                        <a href="#legislacao">10. Legislação</a>
+                        <a href="#contato">11. Contato</a>
+                    </nav>
+                </aside>
+
+                <article class="conteudo-documento">
+                    <section class="secao-documento" id="aceitacao">
+                        <span class="secao-numero">01 | CONDIÇÕES GERAIS</span>
+                        <h2>Aceitação dos termos</h2>
+
+                        <p>
+                            Ao acessar e navegar por este portfólio, o visitante
+                            declara estar ciente das condições apresentadas
+                            nesta página.
+                        </p>
+
+                        <p>
+                            Caso não concorde com alguma disposição, recomenda-se
+                            interromper a utilização do site.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="objetivo">
+                        <span class="secao-numero">02 | FINALIDADE</span>
+                        <h2>Sobre o portfólio</h2>
+
+                        <p>
+                            Este site possui finalidade pessoal, informativa
+                            e profissional. Seu objetivo é apresentar a
+                            trajetória, as competências, a formação e os
+                            projetos de Kauan Lucas Nazatto na área de
+                            logística.
+                        </p>
+
+                        <p>
+                            As informações publicadas não representam,
+                            necessariamente, uma oferta comercial,
+                            proposta de contratação ou garantia de prestação
+                            de serviços.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="propriedade">
+                        <span class="secao-numero">03 | DIREITOS AUTORAIS</span>
+                        <h2>Propriedade intelectual</h2>
+
+                        <p>
+                            Os conteúdos originais publicados neste portfólio,
+                            incluindo textos, elementos gráficos, identidade
+                            visual, imagens próprias e materiais autorais,
+                            são protegidos pela legislação aplicável de
+                            propriedade intelectual.
+                        </p>
+
+                        <p>
+                            Os direitos pertencem ao respectivo autor ou
+                            titular. A publicação neste site não representa
+                            transferência automática desses direitos ao visitante.
+                        </p>
+
+                        <p>
+                            Materiais de terceiros permanecem sujeitos às
+                            respectivas licenças, autorizações e condições
+                            de utilização.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="utilizacao">
+                        <span class="secao-numero">04 | USO DO CONTEÚDO</span>
+                        <h2>Condições de utilização</h2>
+
+                        <p>
+                            O visitante pode acessar o conteúdo para consulta
+                            pessoal, acadêmica ou profissional, respeitando
+                            os direitos dos respectivos titulares.
+                        </p>
+
+                        <p>
+                            Sem autorização do titular ou fundamento legal
+                            aplicável, não é permitido:
+                        </p>
+
+                        <ul>
+                            <li>Reproduzir ou redistribuir materiais protegidos como se fossem próprios.</li>
+                            <li>Utilizar imagens, textos ou elementos visuais para fins comerciais sem autorização.</li>
+                            <li>Remover créditos, atribuições ou informações de autoria.</li>
+                            <li>Modificar e apresentar trabalhos de terceiros como criações próprias.</li>
+                            <li>Utilizar o site de maneira que viole direitos de terceiros ou a legislação aplicável.</li>
+                        </ul>
+                    </section>
+
+                    <section class="secao-documento" id="projetos">
+                        <span class="secao-numero">05 | MATERIAIS</span>
+                        <h2>Projetos e arquivos para download</h2>
+
+                        <p>
+                            Alguns projetos ou materiais podem ser apresentados
+                            com links para visualização, demonstração ou
+                            download.
+                        </p>
+
+                        <p>
+                            A disponibilização de um arquivo não significa,
+                            por si só, que todos os seus elementos estejam
+                            liberados para uso irrestrito, modificação ou
+                            redistribuição.
+                        </p>
+
+                        <p>
+                            Quando houver uma licença específica, autorização
+                            ou atribuição de autoria, suas condições deverão
+                            ser respeitadas.
+                        </p>
+
+                        <p>
+                            O visitante é responsável por verificar a
+                            procedência e as condições de utilização dos
+                            materiais que decidir baixar ou utilizar.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="links">
+                        <span class="secao-numero">06 | NAVEGAÇÃO</span>
+                        <h2>Links e plataformas externas</h2>
+
+                        <p>
+                            O portfólio pode conter links para plataformas,
+                            redes sociais, repositórios, serviços e sites
+                            de terceiros.
+                        </p>
+
+                        <p>
+                            Esses destinos possuem suas próprias regras,
+                            políticas de privacidade e condições de uso.
+                            O responsável pelo portfólio não controla
+                            integralmente o conteúdo, a disponibilidade
+                            ou as práticas dessas plataformas.
+                        </p>
+
+                        <p>
+                            A inclusão de um link não representa,
+                            necessariamente, aprovação ou parceria
+                            institucional com o serviço indicado.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="disponibilidade">
+                        <span class="secao-numero">07 | FUNCIONAMENTO</span>
+                        <h2>Disponibilidade e atualizações</h2>
+
+                        <p>
+                            O portfólio pode passar por alterações,
+                            atualizações, correções ou períodos de
+                            indisponibilidade, inclusive em razão de
+                            manutenção ou limitações da infraestrutura
+                            de hospedagem.
+                        </p>
+
+                        <p>
+                            O responsável busca manter as informações
+                            atualizadas, mas não garante que todos os
+                            conteúdos permaneçam disponíveis ou inalterados
+                            por tempo indeterminado.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="responsabilidade">
+                        <span class="secao-numero">08 | LIMITAÇÕES</span>
+                        <h2>Responsabilidades</h2>
+
+                        <p>
+                            As informações são disponibilizadas com finalidade
+                            de apresentação e consulta. O visitante deve
+                            avaliar sua atualidade e adequação antes de
+                            utilizá-las para tomar decisões.
+                        </p>
+
+                        <p>
+                            O responsável não garante ausência absoluta
+                            de falhas técnicas, interrupções ou erros
+                            decorrentes de serviços externos.
+                        </p>
+
+                        <p>
+                            Nenhuma disposição destes termos pretende
+                            excluir responsabilidades que não possam
+                            ser afastadas pela legislação aplicável.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="alteracoes">
+                        <span class="secao-numero">09 | REVISÕES</span>
+                        <h2>Alterações dos termos</h2>
+
+                        <p>
+                            Estes termos podem ser modificados para refletir
+                            mudanças no portfólio, nos conteúdos publicados
+                            ou nas condições legais aplicáveis.
+                        </p>
+
+                        <p>
+                            A versão vigente será disponibilizada nesta
+                            página, com sua data de atualização.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="legislacao">
+                        <span class="secao-numero">10 | DISPOSIÇÕES LEGAIS</span>
+                        <h2>Legislação aplicável</h2>
+
+                        <p>
+                            Estes termos são interpretados de acordo com
+                            a legislação brasileira, respeitadas as normas
+                            obrigatórias de proteção dos direitos dos
+                            visitantes e demais disposições aplicáveis.
+                        </p>
+
+                        <p>
+                            Eventuais controvérsias deverão ser tratadas
+                            conforme as regras legais de competência
+                            aplicáveis ao caso.
+                        </p>
+                    </section>
+
+                    <section class="secao-documento" id="contato">
+                        <span class="secao-numero">11 | COMUNICAÇÃO</span>
+                        <h2>Dúvidas e solicitações</h2>
+
+                        <p>
+                            Para dúvidas sobre estes termos, autorização
+                            de uso de materiais ou solicitações relacionadas
+                            ao conteúdo publicado, utilize o canal de
+                            contato oficial informado no portfólio.
+                        </p>
+
+                        
+                         <address class="footer-links observacao">   <a href="mailto:klnazatto@gmail.com">E-mail</a></adress>
+                        
+                    </section>
+                </article>
+            </div>
+        </main>
+
+        <footer class="rodape">
+            <p>© <c id="ano"></c> Kauan Lucas Nazatto</p>
+
+            <nav class="rodape-links" aria-label="Documentos legais">
+                <a href="privacidade.html">Privacidade</a>
+                <a href="termos.html" aria-current="page">Termos de uso</a>
+            </nav>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("ano").textContent = new Date().getFullYear();
+
+        const secoes = document.querySelectorAll(".secao-documento");
+        const links = document.querySelectorAll(".indice-documento a");
+
+        const observador = new IntersectionObserver((entradas) => {
+            entradas.forEach((entrada) => {
+                if (!entrada.isIntersecting) return;
+
+                links.forEach((link) => {
+                    link.classList.toggle(
+                        "ativo",
+                        link.getAttribute("href") === `#${entrada.target.id}`
+                    );
+                });
+            });
+        }, {
+            rootMargin: "-15% 0px -70% 0px"
+        });
+
+        secoes.forEach((secao) => observador.observe(secao));
+    </script>
+</body>
+</html>
